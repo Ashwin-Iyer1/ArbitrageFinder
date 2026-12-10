@@ -2,8 +2,6 @@
 
 A read-only odds workbench built on [daankoning/ArbitrageFinder](https://github.com/daankoning/ArbitrageFinder). The original fetcher and GPL-2.0 license are retained. This fork adds named-outcome allocation, cost/rounding analysis, a browser interface and regression tests.
 
-![Settlement Lab](docs/settlement-lab.png)
-
 ## Try it without an API key
 
 ```bash
